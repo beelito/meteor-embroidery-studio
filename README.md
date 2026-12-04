@@ -56,7 +56,7 @@ To update, download the newest APK and install it over the old one. Your designs
 ### Linux
 
 1. Extract the download: `tar xzf meteor-linux-x64.tar.gz`
-2. Run `meteor/embroidream`.
+2. Run `meteor/meteor`.
 3. To add Meteor to your app launcher, run `meteor/data/packaging/install_linux.sh`.
 
 Meteor needs GTK 3, which most desktops already have. Opening and saving files uses `zenity` or `kdialog`.
