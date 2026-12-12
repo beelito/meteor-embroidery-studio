@@ -65,7 +65,7 @@ Meteor needs GTK 3, which most desktops already have. Opening and saving files u
 
 In Meteor, open **Help > Report a problem**. It puts together a report for you to send. Nothing is sent automatically.
 
-Send the report as a [new issue](https://github.com/beelito/meteor-embroidery-studio/issues/new/choose) here, or by email to beelito.dev@gmail.com.
+Send the report as a [new issue](https://github.com/beelito/meteor-embroidery-studio/issues/new/choose) here, or by email to beelito@muse.ai.
 
 ## Source code
 
